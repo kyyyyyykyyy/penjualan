@@ -141,7 +141,7 @@
                                 @endif
                             @else
                                 <a href="{{ route('login') }}" class="w-full py-3 px-6 bg-indigo-600 text-white font-medium rounded-lg hover:bg-indigo-700 transition flex items-center justify-center gap-2">
-                                    Masuk untuk membeli
+                                    Masuk untuk membeli.
                                 </a>
                             @endauth
                         </div>
